@@ -1,0 +1,8 @@
+2026-02-12 17:00:49 INFO  Tc001registration:22 - ***********Starting Tc001*******************
+2026-02-12 17:00:50 INFO  Tc001registration:22 - ***********Starting Tc001*******************
+2026-02-12 17:00:51 INFO  Tc001registration:26 - ***********click on my account link*******************
+2026-02-12 17:00:51 INFO  Tc001registration:26 - ***********click on my account link*******************
+2026-02-12 17:01:01 ERROR Tc001registration:55 - testFail.....
+2026-02-12 17:01:08 INFO  Tc001registration:28 - ***********click on  register link*******************
+2026-02-12 17:01:08 INFO  Tc001registration:30 - ***********provading customer details*******************
+2026-02-12 17:01:09 ERROR Tc001registration:55 - testFail.....
